@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Redundancy System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Data Redundancy System</h2>
+
+<form action="/add" method="POST">
+
+<input type="text" name="name" placeholder="Enter Name" required>
+
+<input type="email" name="email" placeholder="Enter Email" required>
+
+<input type="text" name="phone" placeholder="Enter Phone Number" required>
+
+<button type="submit">Save</button>
+
+</form>
+
+<br>
+
+<a href="/view">View Records</a>
+
+</div>
+
+</body>
+</html>
